@@ -1,0 +1,10 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/intro-node-commonjs"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: npm
+    directory: "/intro-node-es6"
+    schedule:
+      interval: "daily"
